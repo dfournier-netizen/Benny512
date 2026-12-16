@@ -20,8 +20,9 @@ import (
 // one manufacturer nobody follows.
 func standardShare(t *testing.T) *fakeShare {
 	f := newFakeShare(t)
-	f.add(fakeFile{RID: 101, Fixture: "Spiider", Manufacturer: "Robe", Revision: "v1", Uploader: "Manuf.", UUID: "uuid-spiider", LastModified: 1600000000})
-	f.add(fakeFile{RID: 102, Fixture: "Spiider custom", Manufacturer: "Robe", Revision: "u1", Uploader: "User", UUID: "uuid-spiider-user", LastModified: 1600000000})
+	// "Robe Lighting" is GDTF Share's own name (getList, G4 bench 2026-11-19).
+	f.add(fakeFile{RID: 101, Fixture: "Spiider", Manufacturer: "Robe Lighting", Revision: "v1", Uploader: "Manuf.", UUID: "uuid-spiider", LastModified: 1600000000})
+	f.add(fakeFile{RID: 102, Fixture: "Spiider custom", Manufacturer: "Robe Lighting", Revision: "u1", Uploader: "User", UUID: "uuid-spiider-user", LastModified: 1600000000})
 	f.add(fakeFile{RID: 201, Fixture: "JDC1", Manufacturer: "GLP", Revision: "r3", Uploader: "Manuf.", UUID: "uuid-jdc1", LastModified: 1610000000})
 	f.add(fakeFile{RID: 901, Fixture: "Sharpy", Manufacturer: "Clay Paky", Revision: "1", Uploader: "Manuf.", UUID: "uuid-sharpy", LastModified: 1600000000})
 	return f
@@ -276,6 +277,11 @@ func TestFollowedNameMatchingNothingIsReported(t *testing.T) {
 	f := standardShare(t)
 	f.add(fakeFile{RID: 301, Fixture: "MAC Aura", Manufacturer: "Martin Professional", Revision: "1", Uploader: "Manuf.", UUID: "uuid-aura", LastModified: 1600000000})
 	s, _ := newTestService(t, f, nil)
+	// Since G4a the defaults follow "Martin Professional" too; this test is
+	// about a followed "Martin" alone.
+	if _, err := s.SetFollowed([]string{"Robe Lighting", "GLP", "Martin"}); err != nil {
+		t.Fatal(err)
+	}
 	syncOK(t, s)
 	var martin *ManufacturerResult
 	st := s.Status()

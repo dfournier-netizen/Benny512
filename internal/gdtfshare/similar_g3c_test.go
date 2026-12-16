@@ -29,12 +29,17 @@ func TestSimilarNamesIgnorePunctuationAndSpacing(t *testing.T) {
 	}
 }
 
-// TestChromaQIsOfferedNotFollowed: a sync reports "ChromaQ" unmatched, offers
+// TestChromaQIsOfferedNotFollowed: a sync reports a followed "ChromaQ" unmatched, offers
 // GDTF Share's "Chroma-Q", and downloads nothing for it.
 func TestChromaQIsOfferedNotFollowed(t *testing.T) {
 	f := standardShare(t)
 	f.add(fakeFile{RID: 501, Fixture: "Color Force II", Manufacturer: "Chroma-Q", Revision: "1", Uploader: "Manuf.", UUID: "uuid-cf2", LastModified: 1600000000})
-	s, _ := newTestService(t, f, nil) // the default list follows "ChromaQ"
+	s, _ := newTestService(t, f, nil)
+	// A user-entered "ChromaQ" (G4a took it out of the defaults; GDTF Share
+	// lists "Chroma-Q").
+	if _, err := s.SetFollowed([]string{"ChromaQ"}); err != nil {
+		t.Fatal(err)
+	}
 	syncOK(t, s)
 	for _, m := range s.Status().Manufacturers {
 		if m.Name == "ChromaQ" {

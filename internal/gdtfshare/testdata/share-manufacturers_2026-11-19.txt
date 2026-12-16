@@ -1,0 +1,1262 @@
+# Manufacturer names in GDTF Share's getList, fetched by Benny512 on Dom's laptop
+# at 2026-11-19T03:02:25Z (list.json fetchedAt, the G4 bench sync). One name per line,
+# exactly as listed (de-duplicated, sorted case-insensitively). Names only: no files.
+Ablelite
+AC Lighting
+Accolade
+ACME
+ACRUX PRIME
+ADB
+ADJ
+Advatek
+Aec Illuminazione
+AERIS_CITY
+AFX
+afx light
+AGP
+AHLights
+AICPOSE
+Ailisi
+Airstar
+AJacker
+Aladdin
+Aled
+ALESSANDRO
+Alex Hills
+Algam
+Algam Lighting
+ALHP
+Ali Express
+Alien
+ALIENPRO
+Alliage
+ALPHA LITE
+Alson
+ALSTERLIGHTS
+Altman Lighting
+alyma
+Amapro
+Amaran
+AMatveys Fixtures
+Amazon
+American DJ
+American PRO
+AML Lighting
+AMPRO
+AMUSNET
+Anmingli Stage Lighting
+Anolis
+ANT
+Antari
+ANTHONY
+Anzhee
+AOLAIT
+AOPU Lighting
+Aoshow
+AOShowLED
+Ape Labs
+Aputure
+Aputure XT26
+AQool
+Aqua
+Aquatic-Show
+Archwork
+Arena Luci
+Arnold Lichttechnik
+ARRI
+ARRO
+ArtechFX
+Artfox
+Artistic Licence
+Artlumux
+ASHITH
+Assimilate Inc
+ASTERA
+Astera LED Technology
+ATH
+Atomic
+Atomic Pro
+Atomic Pro China
+ATON
+Audibax
+audio espace
+Audioline
+AURASTAGE
+Auratec
+AussieBum
+AV Stumpfl
+AVA
+AVE
+Avilexx
+AVS
+AVTECH
+AXi
+Ayra
+Ayrton
+B and S
+B0035
+B00351
+BAILIANGLIGHTS
+BakaCowpoke
+Barco
+Barwon Heads
+Bazelmans
+BEAM 350 MOVING HEAD
+BeamZ
+BeamZ Pro
+BECEN
+BEESTAR
+Bennetech LLC
+Beto-per
+BETOPPER
+BEYOND LIGHTING
+BHL Technologies
+Big Dipper
+BIGPAR 180
+Bitfocus
+BK Media
+Black Light Design
+Blaster
+blaze by ROCCA
+BLD
+Blearred
+BlenderDMX
+BlenderDMX CHEAP
+BLINDER NICOLA
+Blizzard Lighting LLC
+BLK.Fixture
+BLUE MOON
+Blue Sea Lighting
+Blue Show
+Bluemoon
+BLUESEA HEARTBEAT PRO
+Blueshow
+BML Productions
+BMS
+BOA
+BOA Lighting
+BOCATEC
+Boehlke Beleuchtung
+Bombee
+BoomTone DJ
+Boryli
+BOS Lighting
+Boulder
+Boulder-Lighting
+BRFO
+BRIESE
+Bright
+Brighter
+Brightline
+Brightness
+Briteq
+Brother Brother and Sons
+BS test
+BSL Lighting
+BSM-Lighting
+By.Jeff
+CAIYUN-LedPar
+California Lighting
+Cameo
+Candle And Switch
+Capture Visualiser
+Carrot Industries
+CAST Software
+CAT BEAM
+CB
+CC Binder
+CCLS
+Cems
+CenLED
+centolight
+CENÁRIO ONE
+CFL
+CFX
+CG
+CG-Rental
+Chauvet
+Chauvet DJ
+Chauvet Professional
+chekike
+CHENXING
+Chill-Axe
+China
+China Greeks United
+China Lighting Company
+china rosh
+chinese
+Christophe Ongaro
+Chroma-Q
+ChromaWorx
+Chromlech
+chuj
+Cina
+CINDY
+Cineo
+CINETEC
+Cirkus Stockholm
+Cirque Du Soleil
+CKC Lighting
+CL Club
+Claclou
+Clair Lighting
+Clay Paky
+Clen
+CLEN (China Lighting Company)
+CLF Lighting
+CLS
+Clutch Reliable Performance Solutions
+CLXSQUAD
+Coemar Lighting
+COH
+Coherent Designs
+Color Imagination
+Color Kinetics
+Colordreamer
+ColorKey
+Colornite
+COLORSTAGE
+COMET
+Companhia da Luz
+Company NA
+Concept K
+CONFETTI AND STREAMER
+Conic Designs
+Constantin Noack
+Contest
+Coral
+Core lighting
+CPC LED Bar
+CR34TE
+Creamsource
+CrowdGlow
+Crown Light
+Crown Light Ardo
+Crystal
+CSM
+CTJ LED
+CUE
+CUSTOM
+CVO
+Cyclops Lighting
+CZGOR
+D Show Design
+D.LED
+DAGE
+Dahotecc
+Damian
+DASEN Lighting
+Datewink
+David
+dbnAudile
+dddd
+De Sisti
+Dea Production
+Dedo Weigert Film
+Dedolight
+Default
+Delight
+Depence
+DeSingel
+Desisti
+DG LightDesign
+DGD GDTF
+Diffraction
+Digital Projection
+Digital Sputnik
+DION
+DISANO
+Disguise Technologies Ltd.
+disheng
+Dixon
+DJ Lase
+Dj Power
+DJ World
+DJM LIGHTING
+DJPower
+DJWorld
+DK Light
+DLB
+DLW
+DMG
+Dominar
+dost
+Doug Fleenor
+Dropit
+DTB Lighting
+DTS Lighting
+DVDJ
+DVT Light
+DWM
+E-Lites
+E2r
+Eagle Lite
+Easio
+EastSun
+EAVS
+EB Lighting
+EBI
+Eclipse Lighting
+ECO STAGE
+ED Pro
+EDiS
+Ego Professional
+Ehrgeiz
+EK Lights
+EkC
+Elan
+Elan Lighting
+Elation
+Elation Professional
+electroconcept
+Electronique Service
+Elegant
+Eliminator
+Eliminator Lighting
+ELITE PROLIGHT
+Elumen8
+emc
+EMEX7
+Emmanuel Iglesia
+EmPiiRe
+emplooooo
+Energy 2000
+ENGINEER LIGHTING
+Environmental Lighting
+Epic Games
+Epro
+Epsilon
+EQC
+Equinox
+ER Productions
+ERA
+ERA Lighting
+Erik Nelson Entertainment
+ESIEE
+ETC
+ETEC
+Eurolite
+EVAG
+Event Lighting
+Event X
+Eventljus
+EventPro
+Evolights
+Evolite
+EXALITE EXL
+Excelighting
+Exclusive Lighting
+EXPELEC
+EXPLO
+Explo GmbH
+Expolite
+Exton
+Extreme Stagelights
+Fargo
+Favolight
+Favolite
+FaxMedia
+FB Events
+Feiner Lichttechnik GmbH
+FELUX
+Fenix Stage
+Fieryzeal
+Fiilex
+Filmgear
+Fine Art
+FINEART
+FK boerse
+flamme quentin mazuel
+Flash
+Flash Butrym
+Flashforme
+flashPRO
+floraldecor
+Floris Dijkers
+Fluotec
+FMParty
+FnF
+Focke - Event Lighting Systems
+Foco Light Image
+Follow-Me
+FOS
+FOS Technologies
+fos.design
+FoxCons
+Fractal
+FRACTAVISUAL
+Free Color
+Friedrich Kremer
+Friedsam Showtechnik
+Froggy's Fog
+Froggys Fog
+FS Lighting
+Fun Generation
+Fun_known
+Fun_known_Set
+Furality
+Futurelight
+Fuzzix
+G4L
+GABY
+GAGA PRO LIGHTING EQUIPMENT
+Galaxis
+Galaxis Showtechnik GmbH
+Gamma Led Vision
+Gantom
+GarageCube
+GB Serivice
+GBGS
+Gear4Music
+Generic
+Generic Amazon Light
+Generic_20261
+Ghost
+Gigertop
+GINYU
+Glasson Electronic
+GLG
+Global Truss
+GLP
+GMS
+Godox
+GoldenFish
+Gothylight
+GOTSTAGE
+Grace
+Green Hippo
+greg
+GRIDPOINT
+Griven
+GRM prods
+Gruolin
+GSARC
+GTB
+GTD lighting
+Guangzhou
+Guangzhou Mega Stage Lighting Co
+Guangzhou Shinelight Stage Equipment Factory
+GUISE_FIXTURES
+GVM
+GVS
+GWD
+GWOOLIGHTING
+GZ Bestight
+H LIGHT
+Hackafe
+HAENSEL
+Hagenbach Grill
+HALOMUSIC
+Harbinger
+Hardwater
+HarmanyLX
+Haruto
+HAW Lichtlabor
+Hazebase
+HazerBase
+HDDC
+HEAD
+Helestra Leuchten GmbH
+Helix
+Helix 2
+HERTZNPIXELS
+HG Lights
+HH Lightning
+HH Truss
+HI LUX
+Hi-ltte
+Hi-Tech FX
+Hi-Value
+High End Systems
+Hightek Optoelectronic Limited
+Hive
+Hola Lighting
+HOLDLAMP
+Holiday Coro RGB Pixel Globe
+Homeilight
+Hongfei Lighting Store
+HongYi Stage Lighting
+Hope UC
+HOUSE OF SPARKS
+Howl.J.p.
+HPL Company
+HTH
+HUACAI
+HuayanLight
+HW Untha
+HYL
+Hyperspace Lighting Company
+HYU
+Hyulights
+i.Shine
+IAC
+ibar151120
+IBI
+Ibiza
+Ibiza Light
+IC Event
+ICON Germany
+IDK
+Ignition
+IGUZZINI
+IGUZZINNI
+iLighting
+Illumination
+Illumsolid
+ILUMINA
+Imfeld Engineering
+IMG Stageline
+Imrelax
+InduLED
+Infinity
+inghtsun
+InnLed
+intella
+Intellytech
+InventDesign
+Involight
+Ioversal
+iPablo
+Iridium
+ITOPLITE
+J-MAZ
+J.tec
+Jack Dartford
+Jacks Chinese
+Jans LED
+JB
+JB Systems
+JB-Lighting
+JBLLE LLC
+JC Production
+Jdavis Prosound and Lighting
+JEG
+JEM
+Jenlyn
+jennlights.ar
+JFB
+JK
+JLC design
+JMAZ Lighting
+JMAZ PROFESSIONAL
+JMLX
+JNS
+Jo
+JOAKOO
+Joanet
+Jobet Light
+JOCEL PRO
+JoelLB
+Jofre
+John
+Jolly
+JOSEPH
+JSSL
+JTL
+jtube
+JUAN O
+Juan Ozuna Juda Soft
+jufloor
+JuliantJong
+JVR
+jzh
+K9
+Kadence
+KAM
+Kelvinlight
+KENTO
+Kevorex
+kevorex _ simschlei
+KH
+Kimu
+kingkong
+Kino Flo
+KINOFLO
+KK Audio
+Klangwelten
+knox
+KOKO
+KOLO Laser
+KRISTENSEN LIVE
+Krypton
+KT Technologies
+KUGL
+La Roy
+LA Technologies
+Laguna Lighting
+Laluce Natz
+LaluceNatz
+Lanz Manufaktur
+Laroi
+laser
+Laser Imagineering
+Laser-Zentrale
+LaserAnimation
+LaserFX
+LaserTech Canada
+Laserworld
+Latest Moon Test 150
+lauplinde
+Layher
+laysion
+Lazza
+LBT
+LBT ELECTRONICS
+LC Group
+LC PRO 2
+LCG Pro
+LcPro
+LcR
+LDDE
+LDR
+Le Maitre
+Lebit
+LED Emplo
+LED LA
+Led Structures
+LED-Pixel Test
+LED-TP
+LED.Light
+LED2
+LedDoo
+Ledgo
+Leding
+LEDJ
+LEDRiot
+ledstructures
+leite
+Leonard Meterez
+LetDance
+Leuchtkraft (Stageline)
+Levi
+Lexvision
+LG LIGHTING
+LGDTF Template
+LH
+LiamM
+Liberation
+Lichtlogistik
+Light Action Fixtures
+LIGHT BOX 216Ch
+Light Bright
+Light Emotion
+Light Go
+Light inc
+Light Initiative
+Light Magic
+LIGHT SKY
+Light Up Toys
+Light-Inc
+LIGHT4ME
+LightCraft
+LIGHTEC
+Lightek
+LightGO
+Lightjams
+Lightline
+Lightmaxx
+Lightmen
+Lightsense
+Lightstar
+Lightwave International
+lin
+Lincoln
+Liro Lite
+LiteCom
+Litecraft
+Litedoctor
+LiteGear
+LiteLEES
+Liteless
+Litemover
+Litepanels
+LITEVISION
+LITEVISON
+LiveShow.Help
+Lixada
+Longman
+LongVi_Xligting
+Look Solutions
+Lotus Light
+Loupi Lighting
+LPL
+LQE Lighting
+LSC Control System
+LSM
+LTM
+LTS
+lucas
+Lucendi
+Lucenti
+Lukas
+Luke Gensemer
+Lumalight
+Lumbertainment
+Lumen
+Lumentrix
+Luminex
+LuminLX
+Luminus
+Luminus Lighttech
+LumiPro
+Lumocraft
+Lumuh
+Lupo
+Luxibel
+Luxula
+M-G Lighting
+M-light
+M3ta
+MA Lighting
+Mac Mah
+Madmapper
+Madrix
+Maggie
+magic fx
+Magical Light Shows
+MagicFX
+Magmatic
+Magnus Valsgård
+Maien Light
+Majehrke
+Major Lighting
+Makrozvuk
+MandalaGroup
+MANIAC
+MANTOX
+MAnzo
+Marblerun Music
+Marc
+Marcs Lighting
+MARK
+MarkeEigenbau
+Marslite
+Martin
+Martin Professional
+Mary J. Varher
+Master FX
+MATRIX
+Mattis R
+Mattos Designs
+Matéo Van Hille
+MaximohFoxy
+Maximus
+MaxiStyle
+MBE
+MBSi LED tape 5clr
+MBT
+Mc Crypt
+MDD
+MDG
+Meanreal
+Media LED
+MediaPool Stuttgart
+MEGA LED LIGHTING
+Mega Lighting
+MegaLite
+Megapixel
+Mel UNVRS
+Meteor Lighting
+MG Lighting
+MGLightning
+MGO_Lighting
+Micca
+MIGUEL ESLAVA
+Milight
+MilTec
+MIN
+Minecraft - Theatrical
+Minecraft-Theatrical
+Miner Light
+MiniHead
+Minuit Une
+Mitek
+MIXSO
+MK2.events
+MLight
+MLX
+Mod Scenes
+ModusPro
+Moka
+MOKA SFX
+moLUX
+Monoprice
+Moonliah
+Moonlight
+MorfopoulosS
+Morihei Butai kiko
+MOTIONZ
+Movie D 460Z
+Moviepeople
+Moxlite
+MRca
+MTLite
+MTS Musical
+Multiform Lighting
+MUST
+Mvg
+mvrental
+MVT_Lineartec
+MWLighting
+My Method
+mzmling
+N4
+Nanlite
+Nanlux
+Nanoleaf
+NASA Producciones
+NDR
+Neewer
+Neutral
+NEX LIGHT
+NEXSTRALE
+Nicols
+Niethammer
+NightStage_75
+Nino Light
+NLighting
+No Name
+NONONON.LAB
+Nord
+Nouvoled
+Novalight
+NRGSille Lighting
+Nuvo
+NVibes
+NXT Lights
+NxtLighting
+Obas
+obelie
+Obsidian
+Ocam
+OCD Lighting Systems
+Ocean Optics
+Odin
+Offbrand
+OGSON fixtures
+OhFX
+Omarte
+OMNI SoundLights Support
+ON Lichttechnik
+ONE-FX
+ONIX
+ONYX
+OPPSK
+Ortek
+Osten
+OSUM
+OVATION
+Owen
+OXO Light
+OxProducoes
+Pajaz
+Paladin TM50IP
+Panalux
+Panasonic
+Pangolin Laser Systems
+PAR ATOMIC 2818
+paragon 360
+Parasol Systems
+Party LightSound
+Partyspot
+PavelEU
+Pea Soup
+Peak Tech
+Pegasys
+Pegasys_2026
+Penlight
+perso
+Peska
+PG LED
+Phaseshift
+PHE
+Pheon lux
+Phi
+Philips
+Philips Selecon
+Phillips Hue
+Phocea
+PhoceaLight
+Phocealight _ Dage
+PhotonDevelopment
+Phyy05
+PipeLighting
+PitchPar
+PixelUniverse
+Pixmob
+PLAY
+PLIC
+PLS
+PLS LITES
+Plueer Lights
+Pluslite
+PMLights
+Polar Lights
+Polarlights
+Pomelo
+Portman Lights
+PORTMN CHINA
+Power Lighting
+PowerGems
+pp
+PR electronic
+PR LIGHTING
+PRG
+Prime Creation Events
+PRISMA
+Prisma Pro
+Prizma Lighting
+PRJ
+Pro Church Lights
+Pro light
+Pro Lux
+PRO LUX LED
+Problemaz
+PRODRESS
+proel
+Profoto
+progector86
+Prolight Concepts (UK) Limited
+PROLIGHT SPAIN
+Prolights
+Prolite
+PROLITE ME
+ProliteME
+PROLYCHT
+Prosound
+Prost Lighting
+Provalux
+Prowalls
+PRstage
+PSB
+PSL
+PSR Lighting
+PTL
+PTZ Optics
+Pulse
+Purelight
+PWR
+PX
+PXM
+Pyro
+PyroNunes
+Q
+QQQ
+QR
+Quasar Science
+Que led
+Queled
+R2light
+Rabbsound
+Radioactivity
+randomutility.com
+Rasha Professional
+RATstands
+RayFX
+RBN Mainstage
+RC LIGHTING
+Re-Volt Lighting Design
+Realife Production
+Regent on Broadway
+RELAY
+Remus
+Renewed Vision
+RentalikaLX
+Resolume
+Retro Lamp
+ReveLux
+REYNOLDS
+RGB
+Ridgeyard
+RIKSTEATERN
+Riukoe
+RMB
+Robe Lighting
+ROBERT
+Robert Juliat
+Rockville
+RodMTL
+ROE Visuals 12
+romain
+ROSCO
+Rotolight
+ROXX
+Roy Stage Light
+Roylite
+RP T MORT
+Rproject
+RR LIGHTING
+RTF
+RTI
+Rudderstar
+Rushstage
+RVE
+S und S Elektrodesign
+S-LIGHT
+SA Lighting
+Sader
+SAggm
+Sagitter
+Sailwin
+SAMIM REZA
+Samuel
+San
+SanchezPa
+SandStoneCraft
+Sanyi Light
+Sanyi Lights
+SAT9 India
+Sauca
+SBROTN
+SC Lighting
+Scandalicious
+Scandola Light Audio Media gmbh
+scrollerFinn1
+SEC
+Second String Studios
+Selecon
+Senna
+set
+SET COMUNALE NOVEAU
+SET COMUNALE NOVEAU MISURE AGGIORNATE
+SETUP
+sfxpyro
+SGM
+SGM Light
+SGT
+shaarghot
+Shanghai Opera House
+Sheds
+SHEHDS
+SHEHDS-TSP
+Shenzhen
+Shenzhen Optoelectronics
+Shinko Tada
+Show Technology
+Showco
+ShowlightFI
+Showlite
+ShowPro
+Showtec
+Showtech Aps
+SHOWTECHNIC
+Showtex
+Showup
+SHOWVEN
+side wash 1
+SIGA
+Sigma Services Inc.
+SIGWON
+Silence of the Lights
+Silver Star
+Silverlite by Coemar
+Simon Lights
+sirangana
+Siterui SFX
+SkeneX
+sky beam 320
+SkyLightPro
+SLS
+SLS 150 COB
+SLV Group
+SM Events
+Smode Tech
+Smoke Factory
+SN LIGHT
+SnL Lumitechnique
+Snow Lighting
+Snow Professional Lighting
+Solaris
+Solo
+SONG
+songxu
+SONIC ENT
+Sonilum
+Soniprof
+Soundline
+SPACE LIGHTS
+SpaceLights
+Spark
+SPARK FABRICA
+Sparktacular
+SPIDER
+SPK SPARK
+SPLASH BEAM
+Sportsbeams
+Spot King
+Spotlight
+Spotrack
+Springtree
+SquareLED
+SSP
+Stadthalle
+Stage Effects
+Stage Evolution
+STAGE GEAR
+Stage Vision
+Stage4
+stagetronix
+STAGG
+StairVille
+Stan
+Star Lighting Division
+Starway
+StefanoBigoloni-com
+Stegosaurus
+STELLAR
+Steren
+Sterra
+Stijn de Jong
+StopsMops
+Strand Lighting
+STRYKE PRODUCTIONS
+Studio Due
+Studio5
+studio81
+StudioC
+SUHA PATCH
+SULUS
+SumoLight
+sun star
+Sunbelt
+SUPER2
+SVK
+Sweaty
+Swit
+Syncronorm
+TA PRODUCTIONS
+TableArt
+Tangensis
+tarm AG
+TAURUS
+Taurus Light
+TBF PyroTec
+Tc LIGHHTINH
+TC SUPPLY
+TCMFX
+TDE-Lighttech
+technylight
+Terbly
+test
+test flex
+The LightSource
+The Neon Symphony
+The-One Studio
+Theater_F
+Theatrical
+Theatrixx
+TheDigitalProvingGround
+Thomas
+TIC Lighting
+TIITEE
+TipTop
+TKNL
+TokyoBS
+TOMCAT
+Tomshine
+Tonwerk
+TopStriving
+Toshiba
+TourPro
+TRF
+TRF 3am
+Trinity Lighting
+TripleClear
+Triton Blue
+Trolley
+TSM GmbH
+TSS
+TTE
+TUNA
+Twinkly
+UE5
+UKing
+UKing old
+Ultralite
+Ultratec
+Union Show Techs
+Unitech Digital Media
+Universe25
+Unreal Engine
+Uplus Lighting
+URC
+User Test
+Uteqq
+UTILITECH
+V-Show
+VAL LIGHTING
+Vangaa
+Vari-Lite
+Varytec
+VC Lighting Studio
+Vectorworks Inc
+Vello Light
+VELVET
+VENKY
+Venturelite
+Venue
+Versa-Light
+Vesta
+Vevor
+VGO
+Vision Pro Lighting
+Visual AS
+Viva
+VIVID RGB
+VLTG
+VLTG Beacon 380 IP
+VLTG Spectrix 8
+Volux
+VR Stage Lighting
+VRSL
+Vulcan Lighting
+W12
+Wahlberg
+Wahrgenomen
+WALALA
+Wallmans
+Wallys Lights
+Warmdance
+Wasa Corporation
+WEINAS
+Wenger
+Weywin
+WhoKnows
+Wicked Lasers
+Wieser
+WIRKUNG digital GmbH
+Wisdom
+WISDOM TERMINATOR V9
+WISDOM V7
+WL
+Wlasne
+WLED Project
+WSR PRO
+WZYBUTA
+X-Laser
+X-Lighting
+XBLACK
+XINE
+XINO
+XM-LITE
+Xoop Lighting
+XPCLEOYZ
+YAN XUAN
+YANO
+Yanxuan
+Yeesite
+Yellow River
+Yiflamefly
+YONA
+Your Pixel Store
+Yuer Lighting
+Yuer Lighting NL
+Yuer Lighting NLa
+Yuer Lighting Professional
+Yuexin Lighting
+zactrack Lighting Technologies
+ZFT
+Zola
+zoonqou
+Zweites Deutsches Fernsehen
+ZZIPP
