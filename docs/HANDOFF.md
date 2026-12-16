@@ -1,10 +1,14 @@
 # Benny512 — Session Handoff (current state)
 
-**Last updated:** 2026-12-15 22:13:12 -0500
+**Last updated:** 2026-12-15 22:32:22 -0500
 
 This file says what is true now. It is overwritten in place. Work in flight gets
 a short "Current delta" section at the top, removed once it is merged and
 folded into the sections below.
+
+## Current delta — G4a GDTF Share names (`feat/gdtf-g4a-names`, on `docs/handoff-current-state`)
+
+G4 bench sync read back from the laptop (2026-12-15 22:32:22 -0500): the first real sync (2026-11-18 21:57 -0500) downloaded 198 ACME files, all readable, labels right, then stopped part-way through ACME (Benny512 probably closed; no sync.json written, so the laptop still uses the built-in defaults). "Robe" and "ChromaQ" match nothing on GDTF Share; "Martin", "Chauvet", "SGM", "Astera" hold few files. Owner round 7: `DefaultManufacturers` follows both spellings and uses Robe Lighting and Chroma-Q (19 names). Proved by `TestDefaultManufacturersMatchGDTFShare` against the real getList names (`internal/gdtfshare/testdata/share-manufacturers_2026-11-19.txt`, names only), failing first; older tests that leaned on "Robe" being a default now use GDTF Share's real "Robe Lighting" or set their list explicitly. **Next:** Dom reruns the sync to completion (about 1,750 files, roughly 45 minutes, on a network that is not the lighting adapter) and reports the result.
 
 ## Read this first
 
@@ -132,10 +136,11 @@ into the repo before this file.
 
 ## Waiting on Dom
 
-- **G4: GDTF bench sync on the laptop.** First contact with the real GDTF
-  Share. Report unmatched manufacturer names, failed downloads and unreadable
-  files. The sandbox cannot reach gdtf-share.com. Owner 2026-12-15: G4 waits for
-  the laptop.
+- **G4: finish the GDTF bench sync on the laptop** once G4a is merged and
+  built: let it run to the end (about 45 minutes) and report what Settings ›
+  GDTF Share says (names, waiting downloads, unreadable files). The first run
+  (2026-11-18) stopped part-way; see the Current delta. The sandbox cannot
+  reach gdtf-share.com.
 - **Recover E2/N1/N2 from the desktop** (see above). Owner 2026-12-15: they wait
   for the desktop.
 - **L3 app-window check on Windows:** Edge opens in app mode, remembers its

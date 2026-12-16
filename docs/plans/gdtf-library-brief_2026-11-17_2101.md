@@ -139,6 +139,8 @@ The sandbox cannot reach gdtf-share.com, so G4 is the first real contact.
 | G3b3 | Built on `feat/gdtf-g3b3-library` (on G3b2), awaiting coordinator review | 2026-11-18 08:50:38 -0500 | Fixture library › Add from GDTF library: offline search with labels, GDTF Share single pull, import through the existing parse → confirm → /api/library/import path carrying the label, 20 MB refusal. |
 | G3b4 | Built on `feat/gdtf-g3b4-devices` (on G3b3), awaiting coordinator review | 2026-11-18 09:13:55 -0500 | Inspector GDTF group (all match states, verbatim basis/warning, footprint check option C, name search without guessing, Add to Fixture library) and a GDTF tag on every device card (cached per identity, one request at a time). /api/fixtures gains softwareVersionId/currentPersonality. G3b complete; next G4. |
 | G3c | Built on `feat/gdtf-g3c-polish` (on G3b4), awaiting coordinator review | 2026-11-18 10:20:01 -0500 | Round 6: similar-name suggestions ignore punctuation/spacing (ChromaQ → Chroma-Q offered, never followed); Settings › About › Data folder (GDTF folder, selectable; "off" in a demo; only to loopback requests, others told why). |
+| G4 | Bench sync read back 2026-12-15 | 2026-11-18 21:57 -0500 (sync) | First real sync on the laptop: 198 ACME files downloaded, all readable (118 with an RDM block), labels right (156 Manufacturer, 42 User); stopped after about 6 minutes, 198 of 344 ACME, before any other maker — owner: Benny512 was probably closed. No sync.json was written (the first sync never finished), so the laptop still follows the built-in defaults. Names: "Robe" and "ChromaQ" match nothing; "Martin", "Chauvet", "SGM", "Astera" hold few files beside "Martin Professional", "Chauvet Professional"/"Chauvet DJ", "SGM Light", "Astera LED Technology". |
+| G4a | Built on `feat/gdtf-g4a-names` (on docs/handoff-current-state) | 2026-12-15 22:32:14 -0500 | Round 7: DefaultManufacturers follow both spellings; Robe → Robe Lighting, ChromaQ → Chroma-Q (19 names). Test against the real getList names (testdata, names only) failing first. Next: Dom reruns the sync to completion (about 1,750 files, roughly 45 minutes, off the lighting network). |
 
 ## Owner decisions, round 3 (2026-11-17 21:53, after G1)
 
@@ -177,3 +179,9 @@ The mockup (`docs/design/gdtf-library/mockup_2026-11-17_2309.html`) is the appro
 
 1. **Similar-name suggestions ignore punctuation, spacing and case**, so a followed "ChromaQ" is offered GDTF Share's "Chroma-Q". Still a suggestion only: never followed or aliased automatically.
 2. **Settings › About shows a "Data folder" line** with the GDTF library folder (copyable), and says so in words when the library is off. Not shown in show files, exports or diagnostics, and **shown only on the computer running Benny512** (owner, 11:40: requests from a loopback address; any other browser is told it is shown only there). (The Fixture Library file path is not shown: the server deliberately does not hold it.)
+
+## Owner decisions, round 7 (2026-12-15, after reading the G4 bench sync)
+
+1. **Follow both spellings** where a maker's files sit under two GDTF Share names: keep Martin, Chauvet, SGM, Astera and add Martin Professional, Chauvet Professional, Chauvet DJ, SGM Light, Astera LED Technology. **Replace** Robe and ChromaQ (no files under those names) with Robe Lighting and Chroma-Q.
+2. **The built-in defaults change too**, so new installs start with the corrected list (G4a). An install whose sync.json already exists keeps its user's list.
+3. The first sync stopping part-way was most likely Benny512 being closed; not treated as a defect. Rerun to finish.
