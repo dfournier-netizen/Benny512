@@ -161,7 +161,7 @@ decision record, and prove it against a responder that counts transactions.
 Needs a wireless (CRMX) bench pass to confirm. Engine-level change: its own
 branch, nothing else in it.
 
-### P4. Rewrite `docs/HANDOFF.md` as a current-state file
+### P4. Rewrite `docs/HANDOFF.md` as a current-state file — done 2026-12-15 (docs/handoff-current-state)
 
 It is over 90 KB (about 760 lines once K4 lands) and contradicts itself: it still says agent
 shell access is unavailable "since September 8", that source changes are
