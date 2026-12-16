@@ -40,13 +40,18 @@ import (
 // resolved relative to it.
 const DefaultBaseURL = "https://gdtf-share.com/apis/public/"
 
-// DefaultManufacturers is the owner's starting list (2026-11-17). The user
-// can add and remove names; matching against GDTF Share is case-insensitive
-// and exact — no aliases are guessed, and a name that matches nothing is
-// reported, never dropped.
+// DefaultManufacturers is the owner's starting list (2026-11-17), with the
+// names GDTF Share actually uses (owner 2026-12-15, after the G4 bench sync):
+// where a maker's files sit under two spellings both are followed, and
+// "Robe" / "ChromaQ", which GDTF Share does not list, became "Robe Lighting"
+// and "Chroma-Q". The user can add and remove names; matching against GDTF
+// Share is case-insensitive and exact — no aliases are guessed, and a name
+// that matches nothing is reported, never dropped.
 var DefaultManufacturers = []string{
-	"Ayrton", "Martin", "Elation", "Robe", "Chauvet", "GLP", "Volux", "ADJ",
-	"ACME", "SGM", "Astera", "ChromaQ", "ETC", "High End Systems",
+	"Ayrton", "Martin", "Martin Professional", "Elation", "Robe Lighting",
+	"Chauvet", "Chauvet Professional", "Chauvet DJ", "GLP", "Volux", "ADJ",
+	"ACME", "SGM", "SGM Light", "Astera", "Astera LED Technology", "Chroma-Q",
+	"ETC", "High End Systems",
 }
 
 // Uploader labels. The API's uploader field is "Manuf." or "User"; the API

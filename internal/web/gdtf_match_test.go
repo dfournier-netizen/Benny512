@@ -64,7 +64,7 @@ func TestGDTFMatchEndpoint(t *testing.T) {
 
 	useFakeGDTF(t, h, f, t.TempDir())
 	doJSON(t, handler, "POST", "/api/gdtf/login", map[string]string{"user": "dom", "password": webFakePassword})
-	doJSON(t, handler, "POST", "/api/gdtf/manufacturers", map[string][]string{"manufacturers": {"Robe", "GLP"}})
+	doJSON(t, handler, "POST", "/api/gdtf/manufacturers", map[string][]string{"manufacturers": {"Robe Lighting", "GLP"}})
 	if _, err := h.srv.gdtf.Sync(context.Background()); err != nil {
 		t.Fatal(err)
 	}

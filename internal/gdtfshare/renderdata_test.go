@@ -91,9 +91,9 @@ func renderShare(t *testing.T) *fakeShare {
 	const sw1 = `0x01000000`
 	// Robe: found (device Wash, footprint 20), plus a user upload of it.
 	wash := `<FTRDM ManufacturerID="0x2222" DeviceModelID="0x0001"><SoftwareVersionID Value="` + sw1 + `"><DMXPersonality Value="0x1" DMXMode="Mode 1"/><DMXPersonality Value="0x2" DMXMode="Mode 2"/></SoftwareVersionID></FTRDM>`
-	add(1001, "Robe", "Wash", "DMX v1.3 (fw 1.0)", "Manuf.", 1790000000, renderGDTF(t, "Wash", "Robe Wash LED", dmxModes("Mode 1", 20, "Mode 2", 26), wash, 0), modeList("Mode 1", 20, "Mode 2", 26))
-	add(1002, "Robe", "Wash (tour edit)", "tour v2", "User", 1789000000, renderGDTF(t, "Wash", "Robe Wash LED, tour gobos", dmxModes("Mode 1", 20), wash, 0), modeList("Mode 1", 20))
-	add(1003, "Robe", "Esprite", "v1.0", "Manuf.", 1788000000, renderGDTF(t, "Esprite", "Robe Robin Esprite", dmxModes("Mode 1", 49, "Mode 2", 42), "", 0), modeList("Mode 1", 49, "Mode 2", 42))
+	add(1001, "Robe Lighting", "Wash", "DMX v1.3 (fw 1.0)", "Manuf.", 1790000000, renderGDTF(t, "Wash", "Robe Wash LED", dmxModes("Mode 1", 20, "Mode 2", 26), wash, 0), modeList("Mode 1", 20, "Mode 2", 26))
+	add(1002, "Robe Lighting", "Wash (tour edit)", "tour v2", "User", 1789000000, renderGDTF(t, "Wash", "Robe Wash LED, tour gobos", dmxModes("Mode 1", 20), wash, 0), modeList("Mode 1", 20))
+	add(1003, "Robe Lighting", "Esprite", "v1.0", "Manuf.", 1788000000, renderGDTF(t, "Esprite", "Robe Robin Esprite", dmxModes("Mode 1", 49, "Mode 2", 42), "", 0), modeList("Mode 1", 49, "Mode 2", 42))
 	// Ayrton: likely (versions disagree on personality 1; the device's
 	// version is not listed).
 	spot := `<FTRDM ManufacturerID="0xAAAA" DeviceModelID="0x0001">

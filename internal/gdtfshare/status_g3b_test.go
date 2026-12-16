@@ -16,9 +16,9 @@ import (
 
 // TestProgressNamesTheManufacturer: while a file is downloading, progress
 // says which GDTF Share manufacturer it belongs to and its place among the
-// manufacturers this sync works through ("now Robe (manufacturer 2 of 2)").
+// manufacturers this sync works through ("now Robe Lighting (manufacturer 2 of 2)").
 func TestProgressNamesTheManufacturer(t *testing.T) {
-	f := standardShare(t) // followed by default: GLP (201), Robe (101, 102)
+	f := standardShare(t) // followed by default: GLP (201), Robe Lighting (101, 102)
 	blocked, release := make(chan struct{}), make(chan struct{})
 	f.set(func(f *fakeShare) { f.blockRID, f.blocked, f.releaseCh = 101, blocked, release })
 	s, _ := newTestService(t, f, nil)
@@ -33,8 +33,8 @@ func TestProgressNamesTheManufacturer(t *testing.T) {
 	if err := <-done; err != nil {
 		t.Fatal(err)
 	}
-	if p.Done != 1 || p.Total != 3 || p.Manufacturer != "Robe" || p.ManufacturerIndex != 2 || p.ManufacturerCount != 2 {
-		t.Fatalf("progress during rid 101 = %+v, want 1 of 3 files, Robe, manufacturer 2 of 2", p)
+	if p.Done != 1 || p.Total != 3 || p.Manufacturer != "Robe Lighting" || p.ManufacturerIndex != 2 || p.ManufacturerCount != 2 {
+		t.Fatalf("progress during rid 101 = %+v, want 1 of 3 files, Robe Lighting, manufacturer 2 of 2", p)
 	}
 	if p := s.Status().Progress; p.Manufacturer != "" || p.ManufacturerIndex != 0 {
 		t.Fatalf("progress after the sync still names a manufacturer: %+v", p)

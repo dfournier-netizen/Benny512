@@ -191,7 +191,7 @@ func TestG3b1SearchAndMatchSayInFixtureLibrary(t *testing.T) {
 	handler := h.srv.Handler()
 	useFakeGDTF(t, h, f, t.TempDir())
 	doJSON(t, handler, "POST", "/api/gdtf/login", map[string]string{"user": "dom", "password": webFakePassword})
-	doJSON(t, handler, "POST", "/api/gdtf/manufacturers", map[string][]string{"manufacturers": {"Robe", "GLP"}})
+	doJSON(t, handler, "POST", "/api/gdtf/manufacturers", map[string][]string{"manufacturers": {"Robe Lighting", "GLP"}})
 	if _, err := h.srv.gdtf.Sync(context.Background()); err != nil {
 		t.Fatal(err)
 	}
@@ -248,7 +248,7 @@ func TestG3b1SearchAndMatchSayInFixtureLibrary(t *testing.T) {
 	useFakeGDTF(t, h2, f2, t.TempDir())
 	hd := h2.srv.Handler()
 	doJSON(t, hd, "POST", "/api/gdtf/login", map[string]string{"user": "dom", "password": webFakePassword})
-	doJSON(t, hd, "POST", "/api/gdtf/manufacturers", map[string][]string{"manufacturers": {"Robe"}})
+	doJSON(t, hd, "POST", "/api/gdtf/manufacturers", map[string][]string{"manufacturers": {"Robe Lighting"}})
 	if _, err := h2.srv.gdtf.Sync(context.Background()); err != nil {
 		t.Fatal(err)
 	}
