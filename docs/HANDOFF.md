@@ -36,8 +36,7 @@ Check test toggles are the signed-off exceptions.
 ## State of main
 
 `main` = **v0.4.0** (`d782f9a`, PR #28, GDTF G3c). Tags: v0.1.0 through v0.3.4,
-v0.3.3.1 and v0.4.0 (only v0.4.0 is present in the worktree this file was
-written from; the older list is from the owner's brief, unconfirmed here).
+v0.3.3.1 and v0.4.0 (checked with `git ls-remote origin` on 2026-12-15).
 The repo is the private GitHub repo `DFournier-netizen/Benny512`.
 `.github/workflows/gates.yml` runs every gate on each push and PR. Pushing a
 tag makes CI run the gates and publish a Release with the Windows exe and its
@@ -220,8 +219,8 @@ housekeeping), 14 to 17.
 
 - **Sandbox:** Go is at `/usr/local/go/bin/go`. Every go command needs
   `-buildvcs=false`. Node 22 was used for `node --check`. A browser for render
-  proof: `/usr/bin/google-chrome` was present on 2026-12-15; the Playwright
-  location is not recorded in the repo (unconfirmed). Always render-prove on a
+  proof (2026-12-15): Playwright is a global npm module (`npm root -g`)
+  with Chromium under `/opt/pw-browsers/`; `/usr/bin/google-chrome` also exists. Always render-prove on a
   disposable `--demo` build in a temp directory.
 - **Delivery to Dom:** `git format-patch` plus a `.bat` applier that makes the
   branch with `git switch --no-track -c <branch> <base>` and applies with
